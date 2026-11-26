@@ -1,0 +1,28 @@
+{
+ "ano": {
+  "chave": "2026",
+  "pico": 8,
+  "quando": "2026-11-26T12:02"
+ },
+ "dia": {
+  "chave": "2026-11-26",
+  "pico": 8,
+  "quando": "2026-11-26T12:02"
+ },
+ "mes": {
+  "chave": "2026-11",
+  "pico": 8,
+  "quando": "2026-11-26T12:02"
+ },
+ "picoServidor": 8,
+ "recorde": {
+  "chave": "sempre",
+  "pico": 8,
+  "quando": "2026-11-26T12:02"
+ },
+ "semana": {
+  "chave": "2026-S48",
+  "pico": 8,
+  "quando": "2026-11-26T12:02"
+ }
+}
