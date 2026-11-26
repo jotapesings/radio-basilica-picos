@@ -1,0 +1,35 @@
+# Registra os picos de ouvintes da Rádio Basílica (dia, semana, mês, ano) a cada 5 minutos.
+# Também dá para rodar na mão: aba "Actions" > "Picos da Rádio" > "Run workflow".
+name: Picos da Rádio
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: picos
+  cancel-in-progress: false
+
+jobs:
+  registrar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Ler o servidor da rádio e atualizar os picos
+        run: python registrar_picos.py
+      - name: Salvar (só quando algum pico muda)
+        run: |
+          git config user.name "robo-picos"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add picos.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Picos da rádio"
+          git push
