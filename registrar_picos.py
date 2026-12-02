@@ -1,5 +1,5 @@
 # Registra os picos de ouvintes da Rádio Basílica de Nazaré (dia, semana, mês, ano e recorde).
-# Roda a cada 5 minutos no GitHub Actions e grava picos.json, que o app lê.
+# Roda no GitHub Actions (lendo a cada minuto, veja .github/workflows/picos.yml) e grava picos.json, que o app lê.
 # Conta todo mundo que ouve pelo servidor da rádio: app, site da Basílica, RadiosNet e outros players.
 import datetime
 import json

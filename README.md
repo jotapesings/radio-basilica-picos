@@ -1,6 +1,6 @@
 # Picos de ouvintes — Rádio Basílica de Nazaré
 
-Robô que, a cada 5 minutos, lê o servidor da rádio (`s05.w3bserver.com:20011`) e guarda em `picos.json`
+Robô que, a cada minuto, lê o servidor da rádio (`s05.w3bserver.com:20011`) e guarda em `picos.json`
 o maior número de ouvintes do **dia, semana, mês, ano** e o **recorde**. O aplicativo da Basílica lê esse
 arquivo e mostra na tela da Rádio.
 
@@ -20,7 +20,7 @@ Conta todo mundo que ouve pelo servidor: app, site da Basílica, RadiosNet e out
 8. Vá na aba **Actions**. Se pedir, clique em **I understand my workflows, go ahead and enable them**.
 9. Clique em **Picos da Rádio → Run workflow → Run workflow** para rodar a primeira vez.
 
-Pronto: a partir daí ele roda sozinho a cada 5 minutos (o GitHub às vezes atrasa alguns minutos).
+Pronto: a partir daí ele roda sozinho. Cada rodada fica ~6 h ligada lendo a cada minuto, e a seguinte já espera na fila.
 
 ## Observações
 
